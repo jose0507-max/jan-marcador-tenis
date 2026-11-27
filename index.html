@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="row h-100">
+        <div class="col-12">
+          <div class="mt-5">
+            <h3 for="" class="fw-bold mb-3 fs-4">Score Match</h3>
+            <div class="table-responsive col-8">
+              <table class="table table-ligth table-bordered">
+                <tbody>
+                  <tr>
+                    <td class="names" id="j1">Roger</td>
+                    <td id="s1-j1">0</td>
+                    <td id="s2-j1">0</td>
+                    <td id="s3-j1">0</td>
+                    <td id="puntaje-j1">0</td>
+                  </tr>
+                  <tr>
+                    <td class="names" id="j2">cabal</td>
+                    <td id="s1-j2">0</td>
+                    <td id="s2-j2">0</td>
+                    <td id="s3-j2">0</td>
+                    <td id="puntaje-j2">0</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="col-6">
+            <label for="">Anotar un punto</label>
+            <select class="form-select mb-3" id="select"  aria-label="Default select example">
+              <option selected>Selecciona un jugador</option>
+              <option value="1">Roger</option>
+              <option value="2">Cabal</option>
+            </select>
+            <button class="btn btn-success">Anotar</button>
+
+            <p id="ganador"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./index.js"></script>
+  </body>
+</html>
